@@ -81,3 +81,5 @@ Traceback (most recent call last):
   File "C:\Users\mprah\autotunder\data_collector.py", line 15, in sample_once
     "cpu_percent": psutil.cpu_percent(interval=1),
   File "C:\Users\mprah\miniconda3\envs\tf_env\lib\site-packages\psutil\__init__.py", line 1814, in cpu_percent
+C:\Users\mprah\autotunder\data_collector.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "timestamp": datetime.utcnow().isoformat(),

@@ -12,3 +12,4 @@ Traceback (most recent call last):
   File "C:\Users\mprah\autotunder\data_labeler.py", line 51, in run_labeler
     time.sleep(poll_interval)
 KeyboardInterrupt
+ Starting labeler... labeling new logs automatically...
